@@ -114,6 +114,6 @@ internal class JsonAnkiCardConverter : JsonConverter<AnkiCard>
     
     public override void Write(Utf8JsonWriter writer, AnkiCard value, JsonSerializerOptions options)
     {
-        throw new NotImplementedException();
+        throw new NotSupportedException();
     }
 }

@@ -120,6 +120,6 @@ internal class JsonAnkiNoteConverter : JsonConverter<AnkiNote>
     
     public override void Write(Utf8JsonWriter writer, AnkiNote value, JsonSerializerOptions options)
     {
-        throw new NotImplementedException();
+        throw new NotSupportedException();
     }
 }

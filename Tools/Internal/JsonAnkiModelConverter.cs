@@ -50,6 +50,6 @@ public class JsonAnkiModelConverter : JsonConverter<AnkiModel>, IJsonParametrize
 
     public override void Write(Utf8JsonWriter writer, AnkiModel value, JsonSerializerOptions options)
     {
-        throw new NotImplementedException();
+        throw new NotSupportedException();
     }
 }
